@@ -1,0 +1,18 @@
+
+# Compiled Java files
+*.class
+
+# NetBeans build output
+/build/
+/dist/
+
+# IDE temporary files
+.idea/
+*.log
+
+# Sensitive configuration files
+.env
+config.properties
+
+# NetBeans private settings
+/nbproject/private/
